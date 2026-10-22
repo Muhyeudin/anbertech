@@ -12,14 +12,14 @@ export const siteConfig = {
 
   contact: {
     email: "hello@anbertech.com", // PLACEHOLDER
-    phone: "+92 300 0000000", // PLACEHOLDER
-    phoneHref: "+923000000000", // PLACEHOLDER
-    whatsapp: "923000000000", // PLACEHOLDER — digits only, international format
+    phone: "+92 311 0706372", // PLACEHOLDER
+    phoneHref: "+923110706372", // PLACEHOLDER
+    whatsapp: "923110706372", // PLACEHOLDER — digits only, international format
     address: {
       streetAddress: "PLACEHOLDER street address",
       locality: "Lahore",
-      region: "Punjab",
-      postalCode: "00000",
+      region: "Punjab, Pakistan",
+      postalCode: "38000",
       country: "PK",
     },
   },
@@ -27,7 +27,7 @@ export const siteConfig = {
   social: {
     linkedin: "https://www.linkedin.com/company/anbertech", // PLACEHOLDER
     x: "https://x.com/anbertech", // PLACEHOLDER
-    github: "https://github.com/anbertech", // PLACEHOLDER
+    github: "https://github.com/muhyeudin", // PLACEHOLDER
     youtube: "https://www.youtube.com/@anbertech", // PLACEHOLDER
   },
 
@@ -37,7 +37,7 @@ export const siteConfig = {
     projectsDelivered: 150, // PLACEHOLDER
     clients: 90, // PLACEHOLDER
     countries: 12, // PLACEHOLDER
-    yearsInBusiness: 8, // PLACEHOLDER
+    yearsInBusiness: 14, // PLACEHOLDER
     clientSatisfaction: 98, // PLACEHOLDER — percent
   },
 } as const;

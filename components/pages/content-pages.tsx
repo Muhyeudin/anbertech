@@ -490,6 +490,7 @@ function IndustriesIndex() {
 function IndustryDetail({ slug }: { slug: string }) {
   const industry = getIndustry(slug);
   if (!industry) return null;
+  const relevantStudies = caseStudies.filter((study) => study.industrySlug === industry.slug);
 
   return (
     <PageShell eyebrow="Industries" title={`${industry.name} software solutions`} description={industry.summary}>
@@ -537,16 +538,20 @@ function IndustryDetail({ slug }: { slug: string }) {
           <div>
             <h2 className="font-display text-2xl font-bold text-foreground">Relevant experience</h2>
             <div className="mt-5 space-y-3">
-              {caseStudies
-                .filter((study) => study.industrySlug === industry.slug)
-                .map((study) => (
+              {relevantStudies.length > 0 ? (
+                relevantStudies.map((study) => (
                   <CardLink
                     key={study.slug}
                     href={`/case-studies/${study.slug}`}
                     title={study.title}
                     description="View this illustrative case study."
                   />
-                ))}
+                ))
+              ) : (
+                <p className="rounded-2xl border border-border p-6 leading-relaxed text-muted-foreground">
+                  We do not have a published example for this industry yet. Contact us to discuss your use case.
+                </p>
+              )}
             </div>
           </div>
         </section>
