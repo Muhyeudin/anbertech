@@ -75,10 +75,10 @@ export const industryGroups: NavGroup[] = [
 ];
 
 export const primaryNav: NavEntry[] = [
-  { label: "Services", href: "/services", groups: serviceGroups },
   { label: "AI Solutions", href: "/ai-solutions" },
   { label: "Industries", href: "/industries", groups: industryGroups },
   { label: "Case Studies", href: "/case-studies" },
+  { label: "Services", href: "/services", groups: serviceGroups },
   { label: "Pricing", href: "/pricing" },
   { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },

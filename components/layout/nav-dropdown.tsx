@@ -51,7 +51,7 @@ export function NavDropdown({ label, href, groups }: NavDropdownProps) {
         onClick={() => setOpen((value) => !value)}
         onFocus={() => setOpen(true)}
         className={cn(
-          "hover:bg-elevated/70 hover:text-foreground focus-visible:outline-focus inline-flex items-left gap-1 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-3",
+          "hover:bg-elevated/70 hover:text-foreground focus-visible:outline-focus inline-flex items-center gap-1 rounded-full px-3 py-2 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-3",
           isActive || open ? "text-foreground" : "text-muted-foreground",
         )}
       >
