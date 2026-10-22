@@ -73,6 +73,13 @@ export function MobileNav() {
                   </span>
                 </summary>
                 <div className="space-y-6 px-3 pt-2 pb-4">
+                  <Link
+                    href={entry.href}
+                    aria-current={pathname === entry.href ? "page" : undefined}
+                    className="text-primary-text block rounded-lg px-2 py-2 text-sm font-semibold"
+                  >
+                    View all {entry.label.toLowerCase()}
+                  </Link>
                   {entry.groups.map((group) => (
                     <div key={group.title}>
                       <p className="text-accent-text mb-2 text-xs font-semibold tracking-wider uppercase">
@@ -83,6 +90,7 @@ export function MobileNav() {
                           <li key={link.href}>
                             <Link
                               href={link.href}
+                              aria-current={pathname === link.href ? "page" : undefined}
                               className="text-muted-foreground hover:text-foreground block rounded-lg px-2 py-2"
                             >
                               {link.label}
