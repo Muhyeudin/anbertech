@@ -11,7 +11,7 @@ export const siteConfig = {
     "AnberTech builds AI automation, ERP, CRM, SaaS and custom software that cuts manual work and scales with your business.",
 
   contact: {
-    email: "hello@anbertech.com", // PLACEHOLDER
+    email: "info@anbertech.com", // PLACEHOLDER
     phone: "+92 311 0706372", // PLACEHOLDER
     phoneHref: "+923110706372", // PLACEHOLDER
     whatsapp: "923110706372", // PLACEHOLDER — digits only, international format
@@ -26,12 +26,12 @@ export const siteConfig = {
 
   social: {
     linkedin: "https://www.linkedin.com/company/anbertech", // PLACEHOLDER
-    x: "https://x.com/anbertech", // PLACEHOLDER
-    github: "https://github.com/muhyeudin", // PLACEHOLDER
-    youtube: "https://www.youtube.com/@anbertech", // PLACEHOLDER
+    // x: "https://x.com/anbertech", // PLACEHOLDER
+    // github: "https://github.com/muhyeudin", // PLACEHOLDER
+    // youtube: "https://www.youtube.com/@anbertech", // PLACEHOLDER
   },
 
-  calendlyUrl: "https://calendly.com/anbertech/free-consultation", // PLACEHOLDER
+  calendlyUrl: "https://calendly.com/anbertech92/30min", // PLACEHOLDER
 
   stats: {
     projectsDelivered: 150, // PLACEHOLDER
