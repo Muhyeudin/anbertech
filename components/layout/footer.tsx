@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
-import { FaGithub, FaLinkedinIn, FaYoutube } from "react-icons/fa6";
+import { FaLinkedinIn } from "react-icons/fa6";
 import { footerNav, legalNav } from "@/config/navigation";
 import { siteConfig } from "@/config/site.config";
 import { Button } from "@/components/ui/button";
@@ -8,8 +8,6 @@ import { Logo } from "@/components/brand/logo";
 
 const socialLinks = [
   { label: "LinkedIn", href: siteConfig.social.linkedin, Icon: FaLinkedinIn },
-  { label: "GitHub", href: siteConfig.social.github, Icon: FaGithub },
-  { label: "YouTube", href: siteConfig.social.youtube, Icon: FaYoutube },
 ];
 
 const focusRing =

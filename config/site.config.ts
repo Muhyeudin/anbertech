@@ -17,7 +17,7 @@ export const siteConfig = {
     whatsapp: "923110706372", // PLACEHOLDER — digits only, international format
     address: {
       streetAddress: "PLACEHOLDER street address",
-      locality: "Lahore",
+      locality: "Faisalabad",
       region: "Punjab, Pakistan",
       postalCode: "38000",
       country: "PK",
