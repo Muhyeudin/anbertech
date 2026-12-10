@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATHIND — Non-Woven Solutions Worldwide</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { forest: '#123D4A', leaf: '#F4B942', cream: '#FFF7E8', ink: '#17231F' },
+        fontFamily: { sans: ['DM Sans', 'sans-serif'], display: ['Manrope', 'sans-serif'] }
+      }}
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; }
+    .font-display { font-family: 'Manrope', sans-serif; }
+    .hero-bg {
+      background: linear-gradient(90deg, rgba(8,35,28,.88) 0%, rgba(8,35,28,.58) 48%, rgba(8,35,28,.08) 100%),
+      url('https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=2200&q=90') center/cover;
+    }
+    .float { animation: float 6s ease-in-out infinite; }
+    .float-delay { animation: float 6s ease-in-out 1.5s infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-13px) } }
+    @keyframes reveal { from { opacity:0; transform:translateY(24px) } to { opacity:1; transform:translateY(0) } }
+    .reveal { animation: reveal .9s ease both; }
+    .reveal-delay { animation: reveal 1s .18s ease both; }
+    .product-card img { transition: transform .7s cubic-bezier(.2,.7,.2,1); }
+    .product-card:hover img { transform: scale(1.07); }
+    .marquee { animation: marquee 28s linear infinite; }
+    @keyframes marquee { to { transform: translateX(-50%) } }
+    .blob { border-radius: 42% 58% 61% 39% / 43% 38% 62% 57%; }
+    .nav-link { position:relative; }
+    .nav-link:after { content:''; position:absolute; left:0; bottom:-7px; width:0; height:2px; background:#F4B942; transition:width .3s; }
+    .nav-link:hover:after { width:100%; }
+  </style>
+</head>
+<body class="bg-white text-ink">
+  <!-- Announcement -->
+  <div class="bg-forest text-white text-center text-xs sm:text-sm py-2.5 px-4 tracking-wide">
+    GLOBAL SUPPLY · CUSTOM COLORS · MADE FOR YOUR BUSINESS
+  </div>
+
+  <!-- Navigation -->
+  <header class="absolute z-30 top-10 left-0 w-full text-white">
+    <nav class="max-w-7xl mx-auto px-5 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-xl bg-leaf text-forest grid place-items-center font-display font-extrabold text-xl">F</span>
+        <span class="font-display font-extrabold text-2xl tracking-tight">ATHIND<span class="text-leaf">.</span><small class="block text-[9px] tracking-[.28em] font-semibold -mt-1">NON-WOVEN SOLUTIONS</small></span>
+      </a>
+      <div class="hidden lg:flex items-center gap-9 text-sm font-medium">
+        <a class="nav-link" href="#products">Products</a>
+        <a class="nav-link" href="#about">About us</a>
+        <a class="nav-link" href="#quality">Our standards</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="hidden sm:inline-flex bg-leaf text-forest px-5 py-3 rounded-full font-bold text-sm hover:bg-white transition">Get a Quote <span class="ml-2">↗</span></a>
+      <button id="menuBtn" class="lg:hidden text-2xl" aria-label="Open menu">☰</button>
+    </nav>
+    <div id="mobileMenu" class="hidden lg:hidden mx-5 rounded-2xl bg-forest p-5 space-y-4">
+      <a class="block" href="#products">Products</a><a class="block" href="#about">About us</a><a class="block" href="#quality">Our standards</a><a class="block" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-bg min-h-[720px] lg:min-h-[790px] flex items-center relative overflow-hidden">
+    <div class="absolute right-[8%] top-[26%] w-64 h-64 border border-white/20 blob float hidden md:block"></div>
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 w-full pt-28 pb-20">
+      <div class="max-w-3xl text-white">
+        <div class="reveal inline-flex items-center gap-3 border border-white/30 rounded-full px-4 py-2 text-xs tracking-[.18em] uppercase mb-8">
+          <span class="w-2 h-2 rounded-full bg-leaf"></span> Materials that move the world
+        </div>
+        <h1 class="reveal-delay font-display text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-[1.06] tracking-tight">
+          Beyond fabric.<br><span class="text-leaf">Built for</span> possibilities.
+        </h1>
+        <p class="reveal-delay text-white/80 text-lg leading-8 max-w-xl mt-7">
+          Discover versatile non-woven solutions in a spectrum of colors, finishes and specifications — ready to support your next big idea.
+        </p>
+        <div class="reveal-delay flex flex-wrap gap-4 mt-9">
+          <a href="#products" class="bg-leaf text-forest px-7 py-4 rounded-full font-bold hover:bg-white transition">Explore products <span class="ml-3">↗</span></a>
+          <a href="#contact" class="border border-white/50 px-7 py-4 rounded-full font-semibold hover:bg-white hover:text-forest transition">Discuss your requirements</a>
+        </div>
+        <div class="flex flex-wrap gap-8 mt-16 pt-7 border-t border-white/25 max-w-2xl">
+          <div><div class="font-display text-3xl font-extrabold">01<span class="text-leaf">.</span></div><div class="text-white/65 text-xs mt-1 tracking-wider uppercase">Color variety</div></div>
+          <div><div class="font-display text-3xl font-extrabold">02<span class="text-leaf">.</span></div><div class="text-white/65 text-xs mt-1 tracking-wider uppercase">Custom solutions</div></div>
+          <div><div class="font-display text-3xl font-extrabold">03<span class="text-leaf">.</span></div><div class="text-white/65 text-xs mt-1 tracking-wider uppercase">Worldwide supply</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="absolute bottom-0 right-0 bg-leaf text-forest px-7 py-5 rounded-tl-3xl hidden md:block">
+      <p class="text-[10px] tracking-[.2em] uppercase font-bold">Your material partner</p><p class="font-display text-xl font-extrabold">From concept to delivery.</p>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="bg-cream py-6 overflow-hidden">
+    <div class="flex whitespace-nowrap marquee w-max items-center gap-12 text-forest/65 font-display font-bold tracking-[.2em] text-xs">
+      <span>NON-WOVEN FABRICS</span><span>✳</span><span>COLOR CUSTOMIZATION</span><span>✳</span><span>BULK ORDERS</span><span>✳</span><span>GLOBAL SHIPPING</span><span>✳</span><span>QUALITY MATERIALS</span><span>✳</span>
+      <span>NON-WOVEN FABRICS</span><span>✳</span><span>COLOR CUSTOMIZATION</span><span>✳</span><span>BULK ORDERS</span><span>✳</span><span>GLOBAL SHIPPING</span><span>✳</span><span>QUALITY MATERIALS</span><span>✳</span>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="about" class="py-24 lg:py-32">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+      <div class="relative">
+        <img class="rounded-[2rem] w-full h-[480px] object-cover" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1100&q=90" alt="Textile material texture">
+        <div class="absolute -bottom-7 -right-3 sm:right-8 bg-leaf p-7 rounded-2xl shadow-xl float">
+          <div class="font-display text-4xl font-extrabold text-forest">∞</div><p class="text-forest text-xs font-bold tracking-widest uppercase mt-1">Ways to create</p>
+        </div>
+      </div>
+      <div class="lg:pl-8">
+        <p class="text-forest font-bold text-xs tracking-[.25em] uppercase mb-5">Materials with purpose</p>
+        <h2 class="font-display text-4xl lg:text-5xl font-extrabold leading-tight">A world of choices.<br><span class="text-forest">One reliable source.</span></h2>
+        <p class="text-gray-500 leading-8 mt-7">We help businesses source non-woven products that fit their needs — from everyday essentials to customized solutions. Choose the colors, weights and specifications that work for your market.</p>
+        <a href="#contact" class="inline-flex items-center gap-4 mt-8 font-bold text-forest border-b-2 border-leaf pb-2">Get to know us <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="bg-cream py-24 lg:py-28">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div><p class="text-forest font-bold text-xs tracking-[.25em] uppercase mb-4">Explore our range</p><h2 class="font-display text-4xl lg:text-5xl font-extrabold">Products for every possibility<span class="text-forest">.</span></h2></div>
+        <p class="text-gray-500 max-w-sm leading-7">A flexible range designed to meet different applications, industries and creative requirements.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="product-card group bg-white rounded-3xl overflow-hidden">
+          <div class="overflow-hidden h-72 relative"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=90" alt="Non-woven fabric rolls"><span class="absolute top-5 left-5 bg-white/90 rounded-full px-4 py-2 text-xs font-bold">01 / MATERIAL</span></div>
+          <div class="p-7"><h3 class="font-display text-2xl font-extrabold">Non-Woven Fabric</h3><p class="text-gray-500 text-sm leading-6 mt-3">Versatile fabric options in multiple colors, widths and GSM specifications.</p><a href="#contact" class="inline-flex mt-6 text-forest font-bold text-sm">Explore range <span class="ml-3">↗</span></a></div>
+        </article>
+        <article class="product-card group bg-white rounded-3xl overflow-hidden">
+          <div class="overflow-hidden h-72 relative"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=90" alt="Reusable shopping bags"><span class="absolute top-5 left-5 bg-white/90 rounded-full px-4 py-2 text-xs font-bold">02 / BAGS</span></div>
+          <div class="p-7"><h3 class="font-display text-2xl font-extrabold">Non-Woven Bags</h3><p class="text-gray-500 text-sm leading-6 mt-3">Practical bag solutions with custom sizes, colors and branding options.</p><a href="#contact" class="inline-flex mt-6 text-forest font-bold text-sm">Explore range <span class="ml-3">↗</span></a></div>
+        </article>
+        <article class="product-card group bg-white rounded-3xl overflow-hidden">
+          <div class="overflow-hidden h-72 relative"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=900&q=85" alt="Colorful textile material"><span class="absolute top-5 left-5 bg-white/90 rounded-full px-4 py-2 text-xs font-bold">03 / CUSTOM</span></div>
+          <div class="p-7"><h3 class="font-display text-2xl font-extrabold">Custom Solutions</h3><p class="text-gray-500 text-sm leading-6 mt-3">Tell us your application and specifications. We'll help shape the right solution.</p><a href="#contact" class="inline-flex mt-6 text-forest font-bold text-sm">Discuss a project <span class="ml-3">↗</span></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Color showcase -->
+  <section class="py-24 lg:py-28">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+      <div><p class="text-forest font-bold text-xs tracking-[.25em] uppercase mb-4">Make it yours</p><h2 class="font-display text-4xl lg:text-5xl font-extrabold leading-tight">Your product.<br> <span class="text-forest">Your colors.</span></h2><p class="text-gray-500 leading-8 mt-6 max-w-lg">From subtle neutrals to bold statement shades, explore a wide color palette and request custom options to match your brand or project.</p>
+        <div class="flex flex-wrap gap-3 mt-8">
+          <span class="w-10 h-10 rounded-full bg-[#D9D2C5] ring-4 ring-gray-100"></span><span class="w-10 h-10 rounded-full bg-[#263D35]"></span><span class="w-10 h-10 rounded-full bg-[#F4B942]"></span><span class="w-10 h-10 rounded-full bg-[#C8A3A0]"></span><span class="w-10 h-10 rounded-full bg-[#D7B65D]"></span><span class="w-10 h-10 rounded-full bg-[#6B83A5]"></span><span class="w-10 h-10 rounded-full bg-[#E27E53]"></span><span class="w-10 h-10 rounded-full bg-[#8B8D8A]"></span>
+        </div><p class="text-xs text-gray-400 mt-4">Color swatches are illustrative. Availability depends on product and specification.</p>
+        <a href="#contact" class="inline-flex mt-8 bg-forest text-white px-7 py-4 rounded-full font-bold hover:bg-[#E36B45] transition">Request color options ↗</a>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <img class="rounded-3xl h-64 w-full object-cover mt-10" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=85" alt="Fabric color selection">
+        <img class="rounded-3xl h-64 w-full object-cover" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85" alt="Textile colors">
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality banner -->
+  <section id="quality" class="bg-forest text-white py-24 relative overflow-hidden">
+    <div class="absolute -right-24 -top-32 w-96 h-96 rounded-full border border-white/10"></div><div class="absolute -right-8 -bottom-52 w-[30rem] h-[30rem] rounded-full border border-white/10"></div>
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 relative">
+      <div class="max-w-2xl"><p class="text-leaf font-bold text-xs tracking-[.25em] uppercase mb-5">Why work with us</p><h2 class="font-display text-4xl lg:text-5xl font-extrabold leading-tight">A supply partner that understands what matters.</h2></div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+        <div class="border-t border-white/20 pt-6"><span class="text-leaf text-3xl">✳</span><h3 class="font-display text-xl font-bold mt-5">Product variety</h3><p class="text-white/60 text-sm leading-6 mt-3">Multiple product types and specifications to explore.</p></div>
+        <div class="border-t border-white/20 pt-6"><span class="text-leaf text-3xl">◉</span><h3 class="font-display text-xl font-bold mt-5">Color flexibility</h3><p class="text-white/60 text-sm leading-6 mt-3">Color choices and customization based on requirements.</p></div>
+        <div class="border-t border-white/20 pt-6"><span class="text-leaf text-3xl">◇</span><h3 class="font-display text-xl font-bold mt-5">Quality focus</h3><p class="text-white/60 text-sm leading-6 mt-3">Attention to material details and agreed specifications.</p></div>
+        <div class="border-t border-white/20 pt-6"><span class="text-leaf text-3xl">↗</span><h3 class="font-display text-xl font-bold mt-5">Global reach</h3><p class="text-white/60 text-sm leading-6 mt-3">Export-focused service for customers across markets.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contact" class="py-24 lg:py-28 bg-[#F8F9F6]">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="bg-leaf rounded-[2rem] p-8 sm:p-12 lg:p-16 grid lg:grid-cols-2 gap-12 items-center">
+        <div><p class="text-forest font-bold text-xs tracking-[.25em] uppercase mb-5">Let's get started</p><h2 class="font-display text-4xl lg:text-5xl font-extrabold text-forest leading-tight">Have a product in mind?</h2><p class="text-forest/75 leading-7 mt-6 max-w-lg">Share your product, color, quantity and destination details. Our team can help you take the next step.</p><div class="mt-8 text-sm text-forest font-semibold">Worldwide inquiries welcome · Bulk & customized orders</div></div>
+        <form class="bg-white rounded-3xl p-7 sm:p-9 shadow-xl space-y-4" onsubmit="event.preventDefault(); alert('Thank you! Connect this demo form to your email or CRM to receive inquiries.');">
+          <h3 class="font-display text-2xl font-extrabold mb-2">Request a quotation</h3>
+          <div class="grid sm:grid-cols-2 gap-4"><input required class="w-full bg-cream rounded-xl px-4 py-4 text-sm outline-none focus:ring-2 focus:ring-leaf" placeholder="Your name"><input required type="email" class="w-full bg-cream rounded-xl px-4 py-4 text-sm outline-none focus:ring-2 focus:ring-leaf" placeholder="Work email"></div>
+          <input class="w-full bg-cream rounded-xl px-4 py-4 text-sm outline-none focus:ring-2 focus:ring-leaf" placeholder="Company name">
+          <div class="grid sm:grid-cols-2 gap-4"><select class="w-full bg-cream rounded-xl px-4 py-4 text-sm text-gray-500 outline-none"><option>Select product</option><option>Non-woven fabric</option><option>Non-woven bags</option><option>Custom solution</option></select><input class="w-full bg-cream rounded-xl px-4 py-4 text-sm outline-none focus:ring-2 focus:ring-leaf" placeholder="Destination country"></div>
+          <textarea rows="3" class="w-full bg-cream rounded-xl px-4 py-4 text-sm outline-none focus:ring-2 focus:ring-leaf" placeholder="Tell us your requirements (color, GSM, quantity...)"></textarea>
+          <button class="w-full bg-forest text-white rounded-full py-4 font-bold hover:bg-[#E36B45] transition">Send inquiry <span class="ml-2">↗</span></button>
+          <p class="text-[11px] text-gray-400 text-center">Demo form — connect to your email, CRM or backend before publishing.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#082B36] text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-14">
+        <div class="lg:col-span-2"><div class="font-display font-extrabold text-3xl">ATHIND<span class="text-leaf">.</span></div><p class="text-white/55 max-w-sm leading-7 mt-5">Non-woven products and material solutions for businesses around the world.</p></div>
+        <div><h4 class="font-bold mb-5">Explore</h4><div class="space-y-3 text-sm text-white/60"><a class="block hover:text-leaf" href="#products">Products</a><a class="block hover:text-leaf" href="#about">About us</a><a class="block hover:text-leaf" href="#quality">Why choose us</a></div></div>
+        <div><h4 class="font-bold mb-5">Get in touch</h4><div class="space-y-3 text-sm text-white/60"><a class="block hover:text-leaf" href="#contact">Request a quote</a><p>Worldwide inquiries</p><p>Business-to-business supply</p></div></div>
+      </div>
+      <div class="border-t border-white/15 pt-7 flex flex-col sm:flex-row justify-between gap-3 text-xs text-white/40"><p>© 2026 ATHIND. All rights reserved.</p><p>Designed for global business.</p></div>
+    </div>
+  </footer>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+  </script>
+</body>
+</html>
