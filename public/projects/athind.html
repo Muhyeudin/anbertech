@@ -1,0 +1,1012 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Athind — Worldwide Non-Woven Fabrics &amp; Custom Color Supply</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#4D7C0F',
+        'success': '#3E6A00',
+        'warning': '#B45309',
+        'light-primary': '#78001E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9B1C31',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3E6A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B9F079',
+        'light-on-secondary-container': '#1E3700',
+        'light-tertiary': '#00423B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005B52',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FCF9F3',
+        'light-surface-dim': '#DCDAD4',
+        'light-surface-bright': '#FCF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3ED',
+        'light-surface-container': '#F0EEE8',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E5E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#FDDADA',
+        'light-on-surface-variant': '#584141',
+        'light-outline': '#8C7071',
+        'light-outline-variant': '#E0BFBF',
+        'light-inverse-surface': '#31312D',
+        'light-inverse-on-surface': '#F3F0EA',
+        'light-inverse-primary': '#FFB3B5',
+        'dark-primary': '#FFB3B5',
+        'dark-on-primary': '#680018',
+        'dark-primary-container': '#9B1C31',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#A0D663',
+        'dark-on-secondary': '#1E3700',
+        'dark-secondary-container': '#447200',
+        'dark-on-secondary-container': '#BDF57D',
+        'dark-tertiary': '#8CD4C8',
+        'dark-on-tertiary': '#003731',
+        'dark-tertiary-container': '#005B52',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131410',
+        'dark-on-background': '#E5E2DC',
+        'dark-surface': '#131410',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0E0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2A2A26',
+        'dark-surface-container-highest': '#353531',
+        'dark-on-surface': '#E5E2DC',
+        'dark-surface-variant': '#584141',
+        'dark-on-surface-variant': '#E0BFBF',
+        'dark-outline': '#A78A8A',
+        'dark-outline-variant': '#584141',
+        'dark-inverse-surface': '#E5E2DC',
+        'dark-inverse-on-surface': '#31312D',
+        'dark-inverse-primary': '#AF2C3E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.7px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+
+    @keyframes fadeSlideUp {
+      from { transform: translateY(14px); }
+      to { transform: translateY(0); }
+    }
+
+    @keyframes heroKenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      100% { transform: scale(1.07) translate3d(-1%, -1%, 0); }
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes swatchMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    @keyframes swatchMarqueeReverse {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0); }
+    }
+
+    @keyframes swatchPop {
+      0% { transform: scale(0.985); }
+      55% { transform: scale(1.015); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes cardFilterIn {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .animate-hero-1 { animation: fadeSlideUp 450ms cubic-bezier(0.22, 1, 0.36, 1) 0ms both; }
+    .animate-hero-2 { animation: fadeSlideUp 500ms cubic-bezier(0.22, 1, 0.36, 1) 70ms both; }
+    .animate-hero-3 { animation: fadeSlideUp 500ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both; }
+    .animate-hero-4 { animation: fadeSlideUp 500ms cubic-bezier(0.22, 1, 0.36, 1) 210ms both; }
+
+    .hero-bg-motion {
+      animation: heroKenBurns 18s ease-in-out infinite alternate;
+    }
+
+    .float-badge {
+      animation: floatSlow 3.6s ease-in-out infinite;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: swatchMarquee 36s linear 1.5s infinite;
+    }
+    .marquee-track-reverse {
+      display: flex;
+      width: max-content;
+      animation: swatchMarqueeReverse 42s linear 1.5s infinite;
+    }
+    .marquee-wrapper:hover .marquee-track,
+    .marquee-wrapper:hover .marquee-track-reverse {
+      animation-play-state: paused;
+    }
+
+    @keyframes scrollLiftIn {
+      from { opacity: 0.72; transform: translateY(24px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .swatch-pop {
+      animation: swatchPop 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card-filter-in {
+      animation: cardFilterIn 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .reveal-on-scroll {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-on-scroll.in-view {
+      animation: scrollLiftIn 550ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .nav-link-hover {
+      position: relative;
+    }
+    .nav-link-hover::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background-color: #78001E;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link-hover:hover::after {
+      transform: scaleX(1);
+    }
+
+    .fabric-weave-overlay {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px),
+                        radial-gradient(rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+      background-size: 10px 10px;
+      background-position: 0 0, 5px 5px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-hero-1, .animate-hero-2, .animate-hero-3, .animate-hero-4,
+      .hero-bg-motion, .float-badge, .marquee-track, .marquee-track-reverse,
+      .swatch-pop, .card-filter-in, .reveal-on-scroll.in-view {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+      .nav-link-hover::after {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant">
+      <div id="scroll-progress-bar" class="h-0.5 bg-light-primary origin-left transition-transform duration-state-change" style="transform: scaleX(0);"></div>
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="group flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-light-primary shrink-0 transition-transform duration-state-change group-hover:rotate-12 group-hover:scale-105">
+            <rect x="2" y="2" width="24" height="24" rx="6" stroke="currentColor" stroke-width="2"></rect>
+            <path d="M7 10H21M7 14H21M7 18H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <circle cx="19" cy="18" r="2" fill="#4D7C0F"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">Athind</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#varieties" class="nav-link-hover font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Varieties</span>
+          </a>
+          <a href="#colors" class="nav-link-hover font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Color Studio</span>
+          </a>
+          <a href="#configurator" class="nav-link-hover font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Sample Kit</span>
+          </a>
+          <a href="#logistics" class="nav-link-hover font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Global Supply</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-primary -->
+          <a href="#configurator" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Request Bulk Quote</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Full-Bleed Editorial Hero -->
+      <section class="relative overflow-hidden border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="absolute inset-0 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVUp13I88pGQ9uNfSrHkC0MpKp7HXz4WgmeZ2qr6fSnJT70BVjOxRlABkxM6hk5cUbwweC6M0EM6l-KNrC-ITolO9WPi9YsnRnZU3ibSgoW_17oqchIwVB5S6ofGc55F5tiX2UEGZCry4PnDYhkqQls4J8Wmk1Yi6o71geOk2lrcQdlOdI_h4Ov5YBSe9dgb5Wg2zDVxWRL6jRkwdEPlNflmFuo4N9rbLTYkEEXNAmyJTP4w" alt="Colorful industrial non-woven polypropylene fabric rolls stacked in a sunlit modern textile mill" class="hero-bg-motion w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-surface via-light-surface/95 to-light-surface/40"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-page-margin py-section lg:py-24">
+          <div class="max-w-2xl flex flex-col gap-gutter-lg">
+            <div class="animate-hero-1 float-badge inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">public</span>
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Athind Direct Mill Export · 64+ Countries</span>
+            </div>
+
+            <h1 class="animate-hero-2 font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Engineered non-woven fabrics, dyed to your exact shade.
+            </h1>
+
+            <p class="animate-hero-3 font-body text-body-lg text-light-on-surface max-w-prose text-pretty" data-design-text-token="body-lg">
+              Athind supplies custom-dyed polypropylene rolls, ultrasonic carry bags, medical SMS, and heavy upholstery backing worldwide in 48+ Pantone-matched colors from 15 to 250 GSM.
+            </p>
+
+            <div class="animate-hero-4 flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#configurator" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-state-change group-hover:rotate-12" aria-hidden="true">palette</span>
+                <span data-design-text-token="label-lg">Configure Shade &amp; Quote</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#varieties" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Explore Fabric Grades</span>
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-state-change group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Key Export Metrics Strip -->
+          <div class="animate-hero-4 mt-12 grid grid-cols-2 lg:grid-cols-4 gap-gutter-md bg-light-surface-container-lowest/95 border border-light-outline-variant rounded-md p-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg"><span class="count-up" data-target="48">48</span>+ Shades</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Custom Pantone masterbatch dyeing</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">15–<span class="count-up" data-target="250">250</span> GSM</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Roll widths from 1.6m to 3.2m</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg"><span class="count-up" data-target="7">7</span>-Day Dispatch</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Physical GSM &amp; color swatch kits</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-title-lg text-light-secondary tabular-nums" data-design-text-token="title-lg"><span class="count-up" data-target="64">64</span>+ Countries</span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">ISO 9001 &amp; OEKO-TEX certified</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Animated Color-Palette Ribbon -->
+      <section id="colors" class="py-gutter-xl border-b border-light-outline-variant bg-light-surface-container-low overflow-hidden">
+        <div class="max-w-7xl mx-auto px-page-margin mb-gutter-lg flex flex-wrap items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Living color library, batch-dyed to order
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Hover to pause. Select any shade in the configurator below for your sample kit.
+            </p>
+          </div>
+          <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">ΔE &lt; 0.8 Color Consistency</span>
+        </div>
+
+        <div class="marquee-wrapper w-full overflow-hidden flex flex-col gap-gutter-sm">
+          <div class="marquee-track flex items-center gap-gutter-md px-gutter-md" id="color-marquee-track">
+            <!-- Populated cleanly via inline script for seamless double-loop -->
+          </div>
+          <div class="marquee-track-reverse flex items-center gap-gutter-md px-gutter-md" id="color-marquee-track-reverse">
+            <!-- Populated cleanly via inline script for opposing double-loop -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Bento Product-Variety Grid -->
+      <section id="varieties" class="py-section max-w-7xl mx-auto px-page-margin">
+        <div class="reveal-on-scroll flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Four core non-woven varieties, built for scale
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Filter by application sector to inspect GSM weights, roll widths, and minimum order quantities.
+            </p>
+          </div>
+
+          <!-- Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter product varieties">
+            <button type="button" data-filter="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-label text-label-md transition-colors duration-state-change">
+              <span data-design-text-token="label-md">All Varieties</span>
+            </button>
+            <button type="button" data-filter="packaging" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Packaging &amp; Bags</span>
+            </button>
+            <button type="button" data-filter="medical" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Medical &amp; Hygiene</span>
+            </button>
+            <button type="button" data-filter="industrial" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-md">Industrial &amp; Geo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 2x2 Bento Product Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch" id="variety-grid">
+
+          <!-- Card 1: Spunbond PP Rolls -->
+          <article data-category="packaging industrial" data-variety-name="Spunbond PP Rolls" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="variety-card reveal-on-scroll rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="flex flex-col">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAejJ7-jrhHo-AdELU3G8MDSTAsGaylwspU6_UoIlUAPSi9N5973W7ZKyPPqGFiPsgmZNUPWPS7EIe1X1t-bY1ebcGog15vqEdUzVHvRDByca-F4GDIB0TXmMwE9l614jYf9IdEmXWna-CDVOgbBeOeRFF6qV11IfPnY0EkB7ArJ2uflAcK-pYb9Ls2R4qJ6jh_h73jVWaqhOfTSfbke1CmRJoaWlZjuw7Jjd2BX9nCEdKKkZIl_uQXx_A" alt="Custom-dyed spunbond polypropylene non-woven rolls and color swatches" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Spunbond PP Rolls</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">15–180 GSM · 1.6m–3.2m · MOQ 1,000 kg</p>
+                  </div>
+                  <span class="px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0" data-design-text-token="label-md">48+ Colors</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Uniform tensile strength with UV-stabilized, hydrophilic, or hydrophobic treatments for retail, agriculture, and converting lines.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low/50 flex items-center justify-between">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">12–15 day container lead time</span>
+              <button type="button" data-select-variety="Spunbond PP Rolls" class="select-variety-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Configure &amp; Quote</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 2: Ultrasonic Tote Bags -->
+          <article data-category="packaging" data-variety-name="Ultrasonic Tote Bags" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="variety-card reveal-on-scroll rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="flex flex-col">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaPZHdYf8tXmXDt1mBX3xyL4WACcdp4SBhibdrytt8SB5kAoNpKlyi3eiGd-oeiUv2IGpfAXsmmb_4OzJasGAHEaKV6pDVotzZTibJin6zVwHHtbaHRTBuNesSSVY2DTfcJxWvT2_vixz9ek1WnlryP_ye68i8CZzo2vkiV364LFvB2aTsTflqPAf4p86Zmh27-BWfdd0ZEDmfuabYV-4JdBGG5BAUvRkiP2nG3hiTPJ6J-50LqEk6ukNU4w" alt="Matte ultrasonic heat-sealed non-woven retail tote bags in multiple colors" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ultrasonic Tote Bags</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">70–120 GSM · W-Cut / Box · MOQ 5,000 pcs</p>
+                  </div>
+                  <span class="px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0" data-design-text-token="label-md">Custom Print</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Precision heat-sealed seams, reinforced loop handles, and matte BOPP lamination options for grocery, fashion, and event brands.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low/50 flex items-center justify-between">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Up to 4-color gravure print</span>
+              <button type="button" data-select-variety="Ultrasonic Tote Bags" class="select-variety-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Configure &amp; Quote</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 3: Medical SMS Fabric -->
+          <article data-category="medical" data-variety-name="Medical SMS Fabric" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="variety-card reveal-on-scroll rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="flex flex-col">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkfnl7MLWC9dUA2Emx7bwCncabmQ48uaaycaRpbBHMnGuboVa01FXeSJR8mgYv5iAD7CCZythTKATf8L9NoA_JTuHHb6I1d0dC1Zu5dDPFiMu_R2IsHqsse3MGnWRYioHyzWTsoIOm1rmAVoxXqw6g_mfXviREOxyvbV3JyRydtMim5nO0J7mmRxjXcpzUGFoFmbpf7069WRo6g-9sELV4KQ_gsV6q7wppgp46UsoX79nxqUUJWJnTxw" alt="Sterile medical-grade SMS non-woven fabric rolls in surgical teal and white" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Medical SMS &amp; Meltblown</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">35–65 GSM · ISO 13485 · MOQ 1,500 kg</p>
+                  </div>
+                  <span class="px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0" data-design-text-token="label-md">AAMI Level 2–3</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Triple-layer spunbond-meltblown barrier engineered for surgical gowns, sterile wraps, and breathable hygiene top-sheets.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low/50 flex items-center justify-between">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Alcohol &amp; fluid repellent</span>
+              <button type="button" data-select-variety="Medical SMS Fabric" class="select-variety-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Configure &amp; Quote</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Card 4: Upholstery & Geo-Tex -->
+          <article data-category="industrial" data-variety-name="Upholstery &amp; Geo-Tex" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="variety-card reveal-on-scroll rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="flex flex-col">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFKHleLVz3S4g0fi_DfgOYyqEFrI-COiXMrCqds9S_BHTkYRRZ0XeAvEGZHCshVqJ5yYWze38Mnb_qcyNpFM_8McXM72JjwGFZyJRYhRRdZ-3Chwgse0yIrq8jzpVinVzm5nHQXDDzEqysKf4XmqK0wp6CuxpLBRSgwHuA-uOSBCJx_TwgdG7IEZ9bZSLfKt_j7lL7llNlArZPgHPO9T8m319Re6yWYcExHGfOLuEA-8w6fSrGoV1wf6i7dw" alt="Heavy-duty needle-punched non-woven upholstery backing and geotextile rolls" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter hover:scale-105">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Upholstery &amp; Geo-Tex</h3>
+                    <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">80–250 GSM · High Tensile · MOQ 2,000 kg</p>
+                  </div>
+                  <span class="px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0" data-design-text-token="label-md">FR Available</span>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Needle-punched and heavy spunbond backing for pocket springs, sofa dust covers, automotive liners, and soil stabilization.
+                </p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low/50 flex items-center justify-between">
+              <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Up to 4.2m jumbo widths</span>
+              <button type="button" data-select-variety="Upholstery &amp; Geo-Tex" class="select-variety-btn inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Configure &amp; Quote</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Interactive Fabric Configurator & 3-Step Quote / Sample Request -->
+      <section id="configurator" class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="reveal-on-scroll flex flex-col gap-gutter-sm max-w-2xl mb-gutter-xl">
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Build your custom color run or sample kit
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Test your shade, GSM weight, and roll width in real time, then submit your wholesale inquiry in three quick steps.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+            <!-- Left Column: Live Fabric & Color-Run Configurator -->
+            <div class="lg:col-span-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+              <!-- Live Swatch Preview Canvas -->
+              <div id="swatch-preview-box" class="relative rounded-md p-gutter-lg min-h-[190px] flex flex-col justify-between overflow-hidden transition-colors duration-surface-enter" style="background-color: #78001E; color: #FFFFFF;">
+                <div class="fabric-weave-overlay absolute inset-0 pointer-events-none"></div>
+                <div class="relative flex items-start justify-between gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span id="preview-variety-label" class="font-label text-label-md opacity-90" data-design-text-token="label-md">Spunbond PP Rolls</span>
+                    <span id="preview-color-name" class="font-headline text-headline-md" data-design-text-token="headline-md">Crimson Garnet · KF-104</span>
+                  </div>
+                  <span id="preview-gsm-badge" class="px-gutter-md py-1 rounded-full bg-light-surface-container-lowest/20 font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">70 GSM</span>
+                </div>
+
+                <div class="relative pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md border-t border-white/20">
+                  <div class="flex items-center gap-gutter-md">
+                    <span id="preview-width-label" class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">Width: 1.6m</span>
+                    <span id="preview-moq-label" class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">MOQ: 1,000 kg</span>
+                  </div>
+                  <span class="font-label text-label-md opacity-90" data-design-text-token="label-md">FOB / CIF Ready</span>
+                </div>
+              </div>
+
+              <!-- Dye Shade Picker -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Select Dye Shade (48+ Pantone shades available)</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm" id="swatch-picker-row">
+                  <!-- Populated via JS -->
+                </div>
+              </div>
+
+              <!-- GSM Weight Selector -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Fabric Weight (GSM)</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm" id="gsm-picker-row">
+                  <button type="button" data-gsm="25 GSM" class="gsm-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-md transition-colors duration-state-change">25 GSM</button>
+                  <button type="button" data-gsm="50 GSM" class="gsm-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-md transition-colors duration-state-change">50 GSM</button>
+                  <button type="button" data-gsm="70 GSM" class="gsm-chip px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-mono text-mono-md transition-colors duration-state-change">70 GSM</button>
+                  <button type="button" data-gsm="100 GSM" class="gsm-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-md transition-colors duration-state-change">100 GSM</button>
+                  <button type="button" data-gsm="150 GSM" class="gsm-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-md transition-colors duration-state-change">150 GSM</button>
+                </div>
+              </div>
+
+              <!-- Roll Width Selector -->
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Standard Roll Width</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm" id="width-picker-row">
+                  <button type="button" data-width="1.6m" class="width-chip px-gutter-md py-1.5 rounded-full bg-light-primary text-light-on-primary border border-light-primary font-mono text-mono-md transition-colors duration-state-change">1.6m</button>
+                  <button type="button" data-width="2.4m" class="width-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-md transition-colors duration-state-change">2.4m</button>
+                  <button type="button" data-width="3.2m" class="width-chip px-gutter-md py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-mono-md transition-colors duration-state-change">3.2m</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: 3-Step Quote & Swatch Kit Form -->
+            <div class="lg:col-span-6 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+              <div class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request Quote or Swatch Kit</h3>
+                  <p id="step-subtitle" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Step 1 of 3 · Confirm product &amp; volume</p>
+                </div>
+                <div class="flex items-center gap-gutter-xs font-mono text-mono-md tabular-nums">
+                  <span id="step-pill-1" class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">1</span>
+                  <span id="step-pill-2" class="w-7 h-7 rounded-full bg-light-surface-container text-light-on-surface-variant inline-flex items-center justify-center">2</span>
+                  <span id="step-pill-3" class="w-7 h-7 rounded-full bg-light-surface-container text-light-on-surface-variant inline-flex items-center justify-center">3</span>
+                </div>
+              </div>
+
+              <form id="rfq-form" class="flex flex-col gap-gutter-lg" novalidate>
+                <!-- Step 1 -->
+                <div id="rfq-step-1" class="flex flex-col gap-gutter-md">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Selected Specification</span>
+                    <input id="input-spec-summary" type="text" readonly value="Spunbond PP Rolls · Crimson Garnet (KF-104) · 70 GSM · 1.6m" class="w-full rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-2.5 font-mono text-mono-md text-light-on-surface">
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Request Type</span>
+                    <select id="input-request-type" class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                      <option value="Bulk Container Quote (FOB / CIF)">Bulk Container Quote (FOB / CIF)</option>
+                      <option value="Physical 48-Shade Swatch Kit ($0 Sample, Express Courier)">Physical 48-Shade Swatch Kit (Express Courier)</option>
+                      <option value="Both Bulk Quote &amp; Swatch Kit">Both Bulk Quote &amp; Swatch Kit</option>
+                    </select>
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Estimated Order Volume</span>
+                    <input id="input-volume" type="text" placeholder="e.g., 1x 40ft HQ Container (12,000 kg) or 20,000 bags" class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </label>
+
+                  <div class="pt-gutter-sm flex justify-end">
+                    <button type="button" id="btn-to-step-2" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5 hover:bg-light-primary-container">
+                      <span data-design-text-token="label-lg">Continue to Shipping</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div id="rfq-step-2" class="hidden flex-col gap-gutter-md">
+                  <!-- COMPONENT: input-field-text -->
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Company &amp; Destination Port</span>
+                    <input id="input-company" type="text" placeholder="e.g., NordPack GmbH — Port of Hamburg" class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </label>
+
+                  <!-- COMPONENT: input-field-icon -->
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Work Email</span>
+                    <div class="relative flex items-center">
+                      <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+                      <input id="input-email" type="email" placeholder="procurement@company.com" inputmode="email" class="w-full rounded-DEFAULT bg-light-surface-container-lowest border border-light-outline-variant pl-10 pr-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    </div>
+                  </label>
+
+                  <div class="pt-gutter-sm flex items-center justify-between gap-gutter-md">
+                    <button type="button" id="btn-back-step-1" class="px-gutter-md py-2.5 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container">
+                      <span data-design-text-token="label-lg">Back</span>
+                    </button>
+                    <button type="button" id="btn-to-step-3" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg transition-transform duration-state-change hover:-translate-y-0.5 hover:bg-light-primary-container">
+                      <span data-design-text-token="label-lg">Review &amp; Submit</span>
+                      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Step 3: Confirmation -->
+                <div id="rfq-step-3" class="hidden flex-col gap-gutter-md">
+                  <div class="rounded-DEFAULT bg-light-secondary-container/40 border border-light-outline-variant p-gutter-md flex items-start gap-gutter-md">
+                    <span class="material-symbols-outlined text-[24px] text-light-secondary shrink-0" aria-hidden="true">check_circle</span>
+                    <div class="flex flex-col gap-gutter-xs">
+                      <h4 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Inquiry Ready for Export Desk</h4>
+                      <p id="confirm-summary-text" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                        Reference #KF-8492 prepared. Our export team responds within 12 business hours with FOB/CIF pricing and courier tracking.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="pt-gutter-sm flex items-center justify-between gap-gutter-md">
+                    <button type="button" id="btn-reset-form" class="px-gutter-md py-2.5 rounded-DEFAULT bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container">
+                      <span data-design-text-token="label-lg">Start Another Request</span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Global Logistics & Certifications -->
+      <section id="logistics" class="py-section max-w-7xl mx-auto px-page-margin">
+        <div class="reveal-on-scroll grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <span class="material-symbols-outlined text-[28px] text-light-primary transition-transform duration-state-change group-hover:scale-110 group-hover:-rotate-3 inline-block w-fit" aria-hidden="true">local_shipping</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Worldwide Container Freight</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              FOB and CIF sea freight to 64+ countries with high-density vacuum-compressed roll loading to maximize 40ft HQ capacity.
+            </p>
+          </div>
+          <div class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <span class="material-symbols-outlined text-[28px] text-light-secondary transition-transform duration-state-change group-hover:scale-110 group-hover:-rotate-3 inline-block w-fit" aria-hidden="true">verified</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Certified Mill Standards</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              ISO 9001:2015, ISO 13485 medical grade, and OEKO-TEX Standard 100 compliant. Full lab GSM and tensile reports per batch.
+            </p>
+          </div>
+          <div class="group rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <span class="material-symbols-outlined text-[28px] text-light-primary transition-transform duration-state-change group-hover:scale-110 group-hover:-rotate-3 inline-block w-fit" aria-hidden="true">colorize</span>
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Custom Masterbatch Lab</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              In-house spectrophotometer matching hits your Pantone or physical sample within ΔE &lt; 0.8 across repeat production runs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Athind</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Export Hubs: Rotterdam · Dubai · Houston · Ningbo</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg font-mono text-mono-md text-light-on-surface-variant">
+          <span>exports@athind.com</span>
+          <span>© 2026 Athind</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const swatches = [
+        { name: 'Crimson Garnet', code: 'AT-104', hex: '#78001E', darkText: false },
+        { name: 'Olive Moss', code: 'AT-218', hex: '#3E6A00', darkText: false },
+        { name: 'Terracotta Clay', code: 'AT-312', hex: '#B84A27', darkText: false },
+        { name: 'Surgical Teal', code: 'AT-409', hex: '#005B52', darkText: false },
+        { name: 'Cobalt Indigo', code: 'AT-522', hex: '#1E40AF', darkText: false },
+        { name: 'Ochre Gold', code: 'AT-605', hex: '#B45309', darkText: false },
+        { name: 'Charcoal Slate', code: 'AT-701', hex: '#31312D', darkText: false },
+        { name: 'Raw Linen', code: 'AT-810', hex: '#E5E2DC', darkText: true },
+        { name: 'Sage Mist', code: 'AT-245', hex: '#A0D663', darkText: true },
+        { name: 'Blush Quartz', code: 'AT-119', hex: '#FFB3B5', darkText: true }
+      ];
+
+      let state = {
+        variety: 'Spunbond PP Rolls',
+        color: swatches[0],
+        gsm: '70 GSM',
+        width: '1.6m'
+      };
+
+      // 1. Populate Dual Opposing Color Marquees
+      function renderMarquee(trackEl, list) {
+        if (!trackEl) return;
+        const itemsHtml = list.map(s => `
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shrink-0 transition-transform duration-state-change hover:-translate-y-1 hover:scale-105 hover:border-light-primary">
+            <span class="w-4 h-4 rounded-full border border-light-outline-variant shrink-0" style="background-color: ${s.hex};"></span>
+            <span class="font-label text-label-md text-light-on-surface">${s.name}</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant">${s.code}</span>
+          </div>
+        `).join('');
+        trackEl.innerHTML = itemsHtml + itemsHtml;
+      }
+
+      renderMarquee(document.getElementById('color-marquee-track'), swatches);
+      renderMarquee(document.getElementById('color-marquee-track-reverse'), [...swatches].reverse());
+
+      // 2. Populate Swatch Picker in Configurator
+      const swatchPickerRow = document.getElementById('swatch-picker-row');
+      function renderSwatchButtons() {
+        if (!swatchPickerRow) return;
+        swatchPickerRow.innerHTML = swatches.map(s => {
+          const active = s.code === state.color.code;
+          return `
+            <button
+              type="button"
+              data-swatch-code="${s.code}"
+              aria-label="${s.name} ${s.code}"
+              title="${s.name} (${s.code})"
+              class="w-9 h-9 rounded-full border-2 transition-transform duration-state-change hover:scale-110 ${active ? 'border-light-on-surface scale-110 ring-2 ring-light-primary ring-offset-2' : 'border-light-outline-variant'}"
+              style="background-color: ${s.hex};"
+            ></button>
+          `;
+        }).join('');
+
+        swatchPickerRow.querySelectorAll('button').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const found = swatches.find(s => s.code === btn.dataset.swatchCode);
+            if (found) {
+              state.color = found;
+              updatePreview(true);
+              renderSwatchButtons();
+            }
+          });
+        });
+      }
+
+      function updatePreview(animate = false) {
+        const box = document.getElementById('swatch-preview-box');
+        const varLabel = document.getElementById('preview-variety-label');
+        const colLabel = document.getElementById('preview-color-name');
+        const gsmBadge = document.getElementById('preview-gsm-badge');
+        const widthLabel = document.getElementById('preview-width-label');
+        const specInput = document.getElementById('input-spec-summary');
+
+        if (box) {
+          box.style.backgroundColor = state.color.hex;
+          box.style.color = state.color.darkText ? '#1C1C18' : '#FFFFFF';
+          if (animate) {
+            box.classList.remove('swatch-pop');
+            void box.offsetWidth;
+            box.classList.add('swatch-pop');
+          }
+        }
+        if (varLabel) varLabel.textContent = state.variety;
+        if (colLabel) colLabel.textContent = `${state.color.name} · ${state.color.code}`;
+        if (gsmBadge) gsmBadge.textContent = state.gsm;
+        if (widthLabel) widthLabel.textContent = `Width: ${state.width}`;
+        if (specInput) specInput.value = `${state.variety} · ${state.color.name} (${state.color.code}) · ${state.gsm} · ${state.width}`;
+      }
+
+      renderSwatchButtons();
+      updatePreview(false);
+
+      // 3. GSM & Width Chips
+      document.querySelectorAll('.gsm-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.gsm = btn.dataset.gsm;
+          document.querySelectorAll('.gsm-chip').forEach(c => {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            c.classList.add('bg-light-surface-container-low', 'text-light-on-surface', 'border-light-outline-variant');
+          });
+          btn.classList.remove('bg-light-surface-container-low', 'text-light-on-surface', 'border-light-outline-variant');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+          updatePreview(true);
+        });
+      });
+
+      document.querySelectorAll('.width-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.width = btn.dataset.width;
+          document.querySelectorAll('.width-chip').forEach(c => {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            c.classList.add('bg-light-surface-container-low', 'text-light-on-surface', 'border-light-outline-variant');
+          });
+          btn.classList.remove('bg-light-surface-container-low', 'text-light-on-surface', 'border-light-outline-variant');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+          updatePreview(true);
+        });
+      });
+
+      // 4. Variety Card Selection & Category Filters with Animation
+      document.querySelectorAll('.select-variety-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.variety = btn.dataset.selectVariety;
+          updatePreview(true);
+          document.getElementById('configurator').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      document.querySelectorAll('.filter-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const filter = chip.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach(c => {
+            c.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+          });
+          chip.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+
+          let visibleIdx = 0;
+          document.querySelectorAll('.variety-card').forEach(card => {
+            const cats = card.dataset.category || '';
+            card.classList.remove('card-filter-in');
+            if (filter === 'all' || cats.includes(filter)) {
+              card.classList.remove('hidden');
+              void card.offsetWidth;
+              card.style.animationDelay = `${visibleIdx * 55}ms`;
+              card.classList.add('card-filter-in');
+              visibleIdx += 1;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 5. 3-Step RFQ Form Transitions
+      const step1 = document.getElementById('rfq-step-1');
+      const step2 = document.getElementById('rfq-step-2');
+      const step3 = document.getElementById('rfq-step-3');
+      const subtitle = document.getElementById('step-subtitle');
+      const p1 = document.getElementById('step-pill-1');
+      const p2 = document.getElementById('step-pill-2');
+      const p3 = document.getElementById('step-pill-3');
+
+      function setStep(num) {
+        [step1, step2, step3].forEach((el, idx) => {
+          if (idx + 1 === num) {
+            el.classList.remove('hidden');
+            el.classList.add('flex', 'card-filter-in');
+          } else {
+            el.classList.add('hidden');
+            el.classList.remove('flex', 'card-filter-in');
+          }
+        });
+        [p1, p2, p3].forEach((pill, idx) => {
+          if (idx + 1 <= num) {
+            pill.classList.remove('bg-light-surface-container', 'text-light-on-surface-variant');
+            pill.classList.add('bg-light-primary', 'text-light-on-primary');
+          } else {
+            pill.classList.add('bg-light-surface-container', 'text-light-on-surface-variant');
+            pill.classList.remove('bg-light-primary', 'text-light-on-primary');
+          }
+        });
+        if (num === 1) subtitle.textContent = 'Step 1 of 3 · Confirm product & volume';
+        if (num === 2) subtitle.textContent = 'Step 2 of 3 · Destination & contact';
+        if (num === 3) subtitle.textContent = 'Step 3 of 3 · Request logged';
+      }
+
+      document.getElementById('btn-to-step-2')?.addEventListener('click', () => setStep(2));
+      document.getElementById('btn-back-step-1')?.addEventListener('click', () => setStep(1));
+      document.getElementById('btn-to-step-3')?.addEventListener('click', () => {
+        const company = document.getElementById('input-company')?.value || 'your team';
+        const spec = document.getElementById('input-spec-summary')?.value || '';
+        const confirmText = document.getElementById('confirm-summary-text');
+        if (confirmText) {
+          confirmText.textContent = `Reference #AT-8492 prepared for ${company} (${spec}). Athind's export desk responds within 12 business hours.`;
+        }
+        setStep(3);
+      });
+      document.getElementById('btn-reset-form')?.addEventListener('click', () => setStep(1));
+
+      // 6. Animated Count-Up Metrics + Scroll-Triggered Lift & Parallax
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReducedMotion) {
+        document.querySelectorAll('.count-up').forEach(el => {
+          const target = parseInt(el.dataset.target || '0', 10);
+          if (!target) return;
+          const duration = 800;
+          const start = performance.now();
+          function tick(now) {
+            const progress = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.max(1, Math.round(eased * target));
+            if (progress < 1) requestAnimationFrame(tick);
+            else el.textContent = target;
+          }
+          requestAnimationFrame(tick);
+        });
+
+        // Scroll-triggered lift animation on sections & cards
+        const scrollObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+              scrollObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => scrollObserver.observe(el));
+
+        // Scroll progress bar & subtle hero image parallax
+        const progressBar = document.getElementById('scroll-progress-bar');
+        const heroBg = document.querySelector('.hero-bg-motion');
+        window.addEventListener('scroll', () => {
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          if (progressBar && docHeight > 0) {
+            const ratio = Math.min(Math.max(window.scrollY / docHeight, 0), 1);
+            progressBar.style.transform = `scaleX(${ratio})`;
+          }
+          if (heroBg) {
+            const offset = Math.min(window.scrollY * 0.12, 48);
+            heroBg.style.transform = `scale(1.05) translate3d(0, ${offset}px, 0)`;
+          }
+        }, { passive: true });
+      }
+    })();
+  </script>
+
+
+</body></html>
